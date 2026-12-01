@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<g transform="scale(1.5610) translate(-4 -3)">
+<rect x="7" y="7" width="37" height="37" rx="2" fill="#021642"/>
+<rect x="4" y="3" width="37" height="37" rx="2" fill="url(#ksvi-face)"/>
+<rect x="4" y="3" width="37" height="37" rx="2" fill="url(#ksvi-gloss)"/>
+<path d="M5 40V5a1 1 0 0 1 1-1h33" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M40 6v33a1 1 0 0 1-1 1H6" fill="none" stroke="#001233" stroke-opacity=".3" stroke-width="1.4" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M16.5 16.5 11 22.5l5.5 6" stroke="#fff"/>
+<path d="M27 16.5 32.5 22.5l-5.5 6" stroke="#fff"/>
+<path d="M24.2 14.5 19.3 30.5" stroke="#9fc2ff"/>
+</g>
+<defs>
+<linearGradient id="ksvi-face" x1="4" y1="3" x2="41" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#1f74e6"/><stop offset=".5" stop-color="#0b5fd0"/><stop offset="1" stop-color="#00316f"/></linearGradient>
+<linearGradient id="ksvi-gloss" x1="22" y1="3" x2="22" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+</g>
+</svg>
