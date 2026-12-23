@@ -1,6 +1,7 @@
 ---
 blog: https://medium.com/nanocurrency
 codehost: https://github.com/nanocurrency
+guide: https://assets.nano.org/
 images:
 - nano-icon.svg
 - nano-ar21.svg
