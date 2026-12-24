@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Moot</title>
+  <rect width="64" height="64" rx="15" fill="#1c1b1a"/>
+  <path
+    d="M15 45V26M15 33a8 8 0 0 1 16 0v12M31 33a8 8 0 0 1 16 0v12"
+    fill="none"
+    stroke="#f5f5f3"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="49" cy="15" r="3.5" fill="#ff7a59"/>
+</svg>
